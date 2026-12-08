@@ -1,0 +1,18 @@
+User-agent: *
+Allow: /
+Disallow: /thank-you.html
+
+# AI Search & Generative Engines (GEO)
+User-agent: GPTBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+Sitemap: https://winch-giza.com/sitemap.xml
