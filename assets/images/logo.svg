@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" fill="none">
+  <defs>
+    <linearGradient id="goldGrad" x1="0" y1="0" x2="120" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFE14D"/>
+      <stop offset="55%" stop-color="#F5B800"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <linearGradient id="darkGrad" x1="0" y1="0" x2="0" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0B0E14"/>
+    </linearGradient>
+  </defs>
+  <!-- Shield Base -->
+  <path d="M60 6L108 24V58C108 88 86 108 60 115C34 108 12 88 12 58V24L60 6Z" fill="url(#darkGrad)" stroke="url(#goldGrad)" stroke-width="4.5"/>
+  <!-- Inner Speed Arc -->
+  <path d="M26 42C35 28 47 22 60 22C73 22 85 28 94 42" stroke="url(#goldGrad)" stroke-width="2.5" stroke-linecap="round" opacity="0.45"/>
+  <!-- Flatbed Tow Truck Silhouette -->
+  <path d="M24 72H76L88 52H100L104 64V72H108V79H24V72Z" fill="url(#goldGrad)"/>
+  <path d="M77 56L84 56L90 66H77V56Z" fill="#0B0E14"/>
+  <!-- Hydraulic Ramp + Car Outline on Bed -->
+  <path d="M28 69L44 57H64L72 69H28Z" fill="#F8FAFC" opacity="0.92"/>
+  <path d="M46 59H62L66 65H42L46 59Z" fill="#0B0E14"/>
+  <!-- Beacon Light -->
+  <rect x="85" y="47" width="8" height="4" rx="2" fill="#EF4444"/>
+  <!-- Wheels -->
+  <circle cx="40" cy="80" r="8" fill="#0B0E14" stroke="url(#goldGrad)" stroke-width="3.5"/>
+  <circle cx="40" cy="80" r="2.5" fill="#F8FAFC"/>
+  <circle cx="92" cy="80" r="8" fill="#0B0E14" stroke="url(#goldGrad)" stroke-width="3.5"/>
+  <circle cx="92" cy="80" r="2.5" fill="#F8FAFC"/>
+  <!-- Lightning Bolt Accent -->
+  <path d="M62 27L54 40H61L57 50L68 37H61L62 27Z" fill="url(#goldGrad)"/>
+</svg>
