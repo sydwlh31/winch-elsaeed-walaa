@@ -72,7 +72,7 @@ document.addEventListener('DOMContentLoaded', () => {
       // Track Google Ads conversion event if gtag exists
       if (typeof gtag === 'function') {
         gtag('event', 'conversion', {
-          send_to: 'AW-17935778206',
+          send_to: 'AW-17949301734',
           event_category: 'lead',
           event_label: area || 'dispatch_form'
         });
@@ -100,4 +100,5 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 });
+
 
